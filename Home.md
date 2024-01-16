@@ -5,6 +5,11 @@ Install:
 
 `sudo apt install libncurses5-dev libncursesw5-dev`
 
+
+Installer aussi cJSON library
+
+
+
 https://forums.raspberrypi.com/viewtopic.php?t=294014
 
 `sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`   
