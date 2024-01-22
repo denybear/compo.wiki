@@ -6,7 +6,10 @@ Install:
 `sudo apt install libncurses5-dev libncursesw5-dev`
 
 
-Installer aussi cJSON library
+Also install cJSON library:   
+
+`sudo apt install libcjson1 libcjson-dev`
+
 
 
 
