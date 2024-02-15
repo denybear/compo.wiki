@@ -1,7 +1,7 @@
 # Required hardware
 My own hardware is the following:
 
-* Raspberry PI : 3B headless
+* Raspberry PI : 3B (I've taken the regular GUI version, as it is more simple to setup and provides great performance)
 * a midi keyboard: mine is AKAI MPK mini (mk II)
 * a midi control surface: mine is Novation Launchpad mini (mk II)
 * optionally groovebox for MIDI CLOCK (and great drums!): Novation Circuit
@@ -17,29 +17,45 @@ Diagram of the setup:
 # Setup
 ## Installing OS and software
 1. Use RPI imager ([link](https://www.raspberrypi.com/software/)) to install **regular** PI OS on your raspberry.
+
 2. Remember to click CTRL+SHIFT+X when in Imager to access the advanced options, or click the relevant button. From there, you can enable VNC, SSH, WIFI, and set locales.
+
 3. Boot your RPI and update current system:  
+```
+sudo apt update  
+sudo apt upgrade
+```
 
-		sudo apt update  
-		sudo apt upgrade
+4. Essential software such as qjackctl and fluidsynth should be installed already. Just setup as you wish.
 
+5. Install essential software: a2jmidid, ncurses, cJSON
+```
+sudo apt install a2jmidid  
+sudo apt install libncurses5-dev libncursesw5-dev   
+sudo apt install libcjson1 libcjson-dev
+```
 
-4. Install essential software: Jack audio, a2jmidid, ligconfig9  
+6. Setup autostart, as described in https://forums.raspberrypi.com/viewtopic.php?t=294014
 
-		sudo apt install jackd2  
-		sudo apt install a2jmidid  
-		sudo apt install libconfig9
+`sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`   
+should have :   
+```
+@lxpanel --profile LXDE-pi
+@pcmanfm --desktop --profile LXDE-pi
+@xscreensaver -no-splash
+@bash /home/pi/compo.sh
+```
 
+7. Create a compo/save directory under /home/pi  
+```
+cd /home/pi
+mkdir compo
+mkdir save
+```
 
-5. Create a boocli directory under /home/pi  
+8. Copy compo.a file to /home/pi folder
 
-		mkdir compo
-		mkdir save
+9. Configure jack so it runs a2jmidi at startup
 
-
-6. Copy the 3 pieces files to your boocli folder:
-* boocli.a
-* boocli.sh
-* boocli.cfg
 
 
