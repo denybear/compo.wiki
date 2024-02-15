@@ -2,6 +2,7 @@
 My own hardware is the following:
 
 * Raspberry PI : 3B (I've taken the regular GUI version, as it is more simple to setup and provides great performance)
+* an external USB numeric keypad (mine costs less than 10 EUR), used to activate main functions of COMPO
 * a midi keyboard: mine is AKAI MPK mini (mk II)
 * a midi control surface: mine is Novation Launchpad mini (mk II)
 * optionally groovebox for MIDI CLOCK (and great drums!): Novation Circuit
