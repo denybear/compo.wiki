@@ -12,7 +12,7 @@ Of course, any model of Raspberry greater or equal to 3B should work. Similarly,
 However, some parts of code are very hardware-dependent, so code adjustments should likely be done to accommodate other hardware.
 
 Diagram of the setup:
-
+![](https://github.com/denybear/compo/blob/main/pictures/Picture3.png)
 
 
 # Setup
