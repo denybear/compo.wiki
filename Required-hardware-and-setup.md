@@ -57,8 +57,8 @@ mkdir save
 8. Copy compo.a and compo.sh file to /home/pi folder
 
 9. Configure jack so it runs a2jmidi at startup
-![](https://github.com/denybear/compo/blob/main/pictures/picture1.png)
-![](https://github.com/denybear/compo/blob/main/pictures/picture2.png)
+![](https://github.com/denybear/compo/blob/main/pictures/Picture1.png)
+![](https://github.com/denybear/compo/blob/main/pictures/Picture2.png)
 
 10. compo.sh should now run at startup of RASPI. Enjoy playing with COMPO! 
 
