@@ -13,8 +13,11 @@ However, some parts of code are very hardware-dependent, so code adjustments sho
 
 Diagram of the setup:
 ![](https://github.com/denybear/compo/blob/main/pictures/Picture3.png)
-
-
+   
+   
+Diagram of the jack connections:
+![](https://github.com/denybear/compo/blob/main/pictures/Picture10.png)
+   
 # Setup
 ## Installing OS and software
 1. Use RPI imager ([link](https://www.raspberrypi.com/software/)) to install **regular** PI OS on your raspberry.
@@ -27,9 +30,13 @@ sudo apt update
 sudo apt upgrade
 ```
 
-4. Essential software such as qjackctl and fluidsynth should be installed already. Just setup as you wish.
+4. Essential software such as qjackctl and qsynth should be installed already. If not, you should do:   
+```
+sudo apt install qjackctl  
+sudo apt install qsynth
+```
 
-5. Install essential software: a2jmidid, ncurses, cJSON
+5. Install essential software: a2jmidid, ncurses, cJSON   
 ```
 sudo apt install a2jmidid  
 sudo apt install libncurses5-dev libncursesw5-dev   
@@ -56,9 +63,17 @@ mkdir save
 
 8. Copy compo.a and compo.sh file to /home/pi folder
 
-9. Configure jack so it runs a2jmidi at startup
-![](https://github.com/denybear/compo/blob/main/pictures/Picture1.png)
-![](https://github.com/denybear/compo/blob/main/pictures/Picture2.png)
+9. Configure jack for your audio device and so it runs a2jmidi at startup   
+![](https://github.com/denybear/compo/blob/main/pictures/Picture11.png)
+![](https://github.com/denybear/compo/blob/main/pictures/Picture12.png)
 
-10. compo.sh should now run at startup of RASPI. Enjoy playing with COMPO! 
+10. Configure qsynth so jack is used as midi and audio driver   
+![](https://github.com/denybear/compo/blob/main/pictures/Picture15.png)
+![](https://github.com/denybear/compo/blob/main/pictures/Picture16.png)
+
+11. Also configure qsynth to remove effects, and add a drum track to channel 9   
+![](https://github.com/denybear/compo/blob/main/pictures/Picture13.png)
+![](https://github.com/denybear/compo/blob/main/pictures/Picture14.png)
+
+12. compo.sh should now run at startup of RASPI. Enjoy playing with COMPO! 
 
