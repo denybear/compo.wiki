@@ -62,18 +62,20 @@ mkdir save
 ```
 
 8. Copy compo.a and compo.sh file to /home/pi folder
-
-9. Configure jack for your audio device and so it runs a2jmidi at startup   
+   
+## Configuring jack and qsynth
+   
+1. Configure jack for your audio device and so it runs a2jmidi at startup   
 ![](https://github.com/denybear/compo/blob/main/pictures/Picture11.png)
 ![](https://github.com/denybear/compo/blob/main/pictures/Picture12.png)
 
-10. Configure qsynth so jack is used as midi and audio driver   
+2. Configure qsynth so jack is used as midi and audio driver; remove "autoconnect midi inputs"   
 ![](https://github.com/denybear/compo/blob/main/pictures/Picture15.png)
 ![](https://github.com/denybear/compo/blob/main/pictures/Picture16.png)
 
-11. Also configure qsynth to remove effects, and add a drum track to channel 9   
+3. Also configure qsynth to remove effects, and add a drum track to channel 9   
 ![](https://github.com/denybear/compo/blob/main/pictures/Picture13.png)
 ![](https://github.com/denybear/compo/blob/main/pictures/Picture14.png)
 
-12. compo.sh should now run at startup of RASPI. Enjoy playing with COMPO! 
+4. compo.sh should now run at startup of RASPI. Enjoy playing with COMPO! 
 
